@@ -1,5 +1,5 @@
 == Contents ==
 
-  * [[howtos|Howtos]]
-  * [[http://www.noaaport.net/files/nbsp-readmes|Readme files]]
+  * [[Howtos|howtos]]
+  * [[Readme files|http://www.noaaport.net/files/nbsp-readmes]]
     in the Nbsp source distribution.
