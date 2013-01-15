@@ -1,1 +1,1 @@
-[[Wiki home|https://bitbucket.org/noaaport/nbsp/wiki/Home]]
+[[Home|https://bitbucket.org/noaaport/nbsp/wiki/Home]]
