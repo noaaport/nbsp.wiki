@@ -1,0 +1,22 @@
+== Howtos ==
+
+=== Master-Slave setups ===
+
+  * [[howtos/master-setup.readme|Setting up a master]]
+  * [[howtos/slave-setup.readme|Setting up a slave]]
+  * Setting up a memory spool
+  ** [[howtos/mspoolbdb.readme|Manually]]
+  ** [[howtos/mspoolbdb-note.readme|Using nbspreconfigure]]
+
+=== Troubleshooting ===
+
+  * Using nbsppanic
+  * Using nbsppostinstall
+
+=== Updating ===
+
+  * [[howtos/nbspupdate.readme|Using nbspupdate]]
+
+=== Ingesting from external sources ===
+
+   * [[howtos/nbspinsert.readme|Using nbspinsert]]
