@@ -2,7 +2,7 @@
 
 === Master-Slave setups ===
 
-  * [[howtos/master-setup.readme|Setting up a master]]
+  * [[Setting up a master|howtos/master-setup.readme]]
   * [[howtos/slave-setup.readme|Setting up a slave]]
   * Setting up a memory spool
   ** [[howtos/mspoolbdb.readme|Manually]]
