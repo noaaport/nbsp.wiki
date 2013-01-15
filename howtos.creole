@@ -6,7 +6,7 @@
   * [[howtos/slave-setup.readme|Setting up a slave]]
   * Setting up a memory spool
   ** [[howtos/mspoolbdb.readme|Manually]]
-  ** [[howtos/mspoolbdb-note.readme.wiki|Using nbspreconfigure]]
+  ** [[howtos/mspoolbdb-note.readme|Using nbspreconfigure]]
 
 === Troubleshooting ===
 
