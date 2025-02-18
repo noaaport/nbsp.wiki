@@ -1,2 +1,2 @@
-[[noaaport.net|http://noaaport.net]]
-[[nbsp.wiki|https://bitbucket.org/noaaport/nbsp/wiki/Home]]
+* [[noaaport.net|http://noaaport.net]]
+* [[nbsp.wiki|https://bitbucket.org/noaaport/nbsp/wiki/Home]]
